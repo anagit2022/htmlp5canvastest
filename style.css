@@ -1,0 +1,27 @@
+body, html {
+  margin: 0;
+  padding: 0;
+}
+
+.screen {
+  display: none;
+  width: 100vw;
+  height: 100vh;
+  justify-content: center;
+  align-items: center;
+}
+
+#menuScreen {
+  background: #ffe9d8;
+  display: flex; /* first screen visible */
+}
+
+#playScreen {
+  background: #ffc5b7;
+  position: relative;
+}
+
+#p5container {
+  width: 100%;
+  height: 100%;
+}

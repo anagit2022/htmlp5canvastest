@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8" />
+  <title>Show Canvas On Click</title>
+
+  <style>
+    html, body {
+      margin: 0;
+      padding: 0;
+      width: 100%;
+      height: 100%;
+      overflow: hidden;
+    }
+
+    /* First screen */
+    #menuScreen {
+      width: 100vw;
+      height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      background: #ffe4ce;
+      flex-direction: column;
+    }
+
+    /* p5 screen (canvas parent container) */
+    #p5Screen {
+      width: 100vw;
+      height: 100vh;
+      display: none;     /* hidden initially */
+      position: relative;
+      background: black;
+    }
+
+    #showCanvasBtn {
+      padding: 15px 25px;
+      font-size: 20px;
+      border: none;
+      border-radius: 10px;
+      background: #ff6a3d;
+      color: white;
+      cursor: pointer;
+    }
+
+    #backBtn {
+      position: absolute;
+      top: 20px;
+      left: 20px;
+      z-index: 10;
+      padding: 10px 20px;
+      border: none;
+      border-radius: 10px;
+      background: #ff6a3d;
+      color: white;
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- First HTML screen -->
+  <div id="menuScreen">
+    <h1>Welcome Screen</h1>
+    <button id="showCanvasBtn">Start p5 Canvas</button>
+  </div>
+
+  <!-- p5 full-screen canvas container -->
+  <div id="p5Screen">
+    <button id="backBtn">Back</button>
+  </div>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/p5.js/1.6.0/p5.min.js"></script>
+  <script src="sketch.js"></script>
+  <script src="main.js"></script>
+
+</body>
+</html>
